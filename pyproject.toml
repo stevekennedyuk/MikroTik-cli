@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "miktrotik-cli"
+version = "0.1.0"
+description = "Pure-Python implementation of the MikroTik RouterOS binary API, with a CLI."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { file = "LICENSE" }
+authors = [{ name = "Steve" }]
+keywords = ["mikrotik", "routeros", "api", "network", "cli"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: System :: Networking",
+]
+# Stdlib only - no runtime dependencies.
+dependencies = []
+
+[project.scripts]
+mikrotik-cli = "mikrotik_cli:main"
+
+[tool.setuptools]
+py-modules = ["mikrotik_api", "mikrotik_cli"]
